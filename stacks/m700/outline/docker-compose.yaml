@@ -21,7 +21,7 @@ services:
       - outline
 
   redis:
-    image: redis@sha256:315270d166080f537bbdf1b489b603aaaa213cb55a544acfa51feb7481abb1c0
+    image: redis@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96
     env_file: .env
     restart: unless-stopped
     expose:
