@@ -24,7 +24,7 @@ services:
   #     <<: *default-healthcheck
 
   synapse:
-    image: matrixdotorg/synapse:latest@sha256:3a18f811c6269f0e814e38496e90869cf7aeb05fc4301526cdd31608fef63616
+    image: matrixdotorg/synapse:latest@sha256:e2fe2a5087ace65923dee10611996212f56219bccc56888e3585b95426dd0044
     container_name: synapse
     restart: unless-stopped
     # depends_on:
