@@ -7,7 +7,7 @@ x-healthcheck: &default-healthcheck
 services:
   dozzle:
     container_name: dozzle
-    image: amir20/dozzle:latest@sha256:fa12525776bf665147d82bf031ff262ee89a0a12454122558a353ec38ada4aaf
+    image: amir20/dozzle:latest@sha256:eb26b30adc2284e7b1a0ba2aeda78b1665c5271942c4b00c9d68e5a313ea4ac9
     restart: unless-stopped
     expose:
       - "8080"
